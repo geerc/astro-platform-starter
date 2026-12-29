@@ -1,0 +1,597 @@
+Player Name,Pos,Value,NFL_Team
+Jahmyr Gibbs,RB1,9999.0,DET
+Jaxon Smith-Njigba,WR1,9999.0,SEA
+Ja'Marr Chase,WR2,9595.0,CIN
+Bijan Robinson,RB2,9470.0,ATL
+Josh Allen,QB1,8983.0,BUF
+Kenneth Walker III,RB3,8849.0,KCC
+CeeDee Lamb,WR3,8561.0,DAL
+Trey McBride,TE1,8287.0,ARI
+Amon-Ra St. Brown,WR4,8251.0,DET
+Brock Bowers,TE2,8233.0,LVR
+Justin Jefferson,WR5,8130.0,MIN
+Christian McCaffrey,RB4,8117.0,SFO
+James Cook,RB5,8077.0,BUF
+Malik Nabers,WR6,8028.0,NYG
+Puka Nacua,WR7,7925.0,LAR
+Joe Burrow,QB2,7906.0,CIN
+Matthew Golden,WR8,7836.0,GBP
+Chuba Hubbard,RB6,7783.0,CAR
+Brock Purdy,QB3,7718.0,SFO
+Christian Watson,WR9,7417.0,GBP
+Bhayshul Tuten,RB7,7404.0,JAC
+Bucky Irving,RB8,7364.0,TBB
+Caleb Williams,QB4,7358.0,CHI
+Parker Washington,WR10,7352.0,JAC
+Luther Burden,WR11,7322.0,CHI
+Nico Collins,WR12,7287.0,HOU
+Zay Flowers,WR13,7255.0,BAL
+Tee Higgins,WR14,7249.0,CIN
+Isaiah Likely,TE3,7164.0,NYG
+George Pickens,WR15,7138.0,DAL
+Drake London,WR16,7134.0,ATL
+Chris Olave,WR17,7130.0,NOS
+Tetairoa McMillan,WR18,7115.0,CAR
+Javonte Williams,RB9,6903.0,DAL
+Jonathan Taylor,RB10,6831.0,IND
+Ashton Jeanty,RB11,6798.0,LVR
+D'Andre Swift,RB12,6786.0,CHI
+DeVonta Smith,WR19,6711.0,PHI
+Garrett Wilson,WR20,6704.0,NYJ
+Dak Prescott,QB5,6690.0,DAL
+George Kittle,TE4,6688.0,SFO
+Patrick Mahomes,QB6,6620.0,KCC
+Trevor Lawrence,QB7,6594.0,JAC
+Blake Corum,RB13,6571.0,LAR
+Breece Hall,RB14,6561.0,NYJ
+Derrick Henry,RB15,6495.0,BAL
+Drake Maye,QB8,6463.0,NEP
+Kyren Williams,RB16,6454.0,LAR
+Jordan Love,QB9,6446.0,GBP
+Colston Loveland,TE5,6427.0,CHI
+Carnell Tate,WR21,6368.0,TEN
+Jayden Daniels,QB10,6357.0,WAS
+Lamar Jackson,QB11,6337.0,BAL
+Jameson Williams,WR22,6335.0,DET
+Tyler Warren,TE6,6323.0,IND
+Jeremiyah Love,RB17,6317.0,ARI
+Jaylen Warren,RB18,6312.0,PIT
+Jonah Coleman,RB19,6237.0,DEN
+Rome Odunze,WR23,6097.0,CHI
+Harold Fannin,TE7,5977.0,CLE
+Mike Evans,WR24,5956.0,SFO
+Omarion Hampton,RB20,5938.0,LAC
+Chase Brown,RB21,5935.0,CIN
+KC Concepcion,WR25,5927.0,CLE
+D.J. Moore,WR26,5898.0,BUF
+Zach Charbonnet,RB22,5894.0,SEA
+Quinshon Judkins,RB23,5882.0,CLE
+Jared Goff,QB12,5803.0,DET
+Tucker Kraft,TE8,5802.0,GBP
+Jalen Coker,WR27,5760.0,CAR
+Bryce Young,QB13,5753.0,CAR
+Ollie Gordon II,RB24,5668.0,MIA
+Jordyn Tyson,WR28,5664.0,NOS
+C.J. Stroud,QB14,5659.0,HOU
+Emeka Egbuka,WR29,5651.0,TBB
+Sam LaPorta,TE9,5647.0,DET
+Rashee Rice,WR30,5630.0,KCC
+Cam Skattebo,RB25,5623.0,NYG
+De'Von Achane,RB26,5613.0,MIA
+Ladd McConkey,WR31,5562.0,LAC
+Braelon Allen,RB27,5502.0,NYJ
+Saquon Barkley,RB28,5483.0,PHI
+Davante Adams,WR32,5473.0,LAR
+Denzel Boston,WR33,5445.0,CLE
+Seattle Seahawks,DST1,5441.0,SEA
+Kyle Monangai,RB29,5437.0,CHI
+Tony Pollard,RB30,5407.0,TEN
+Michael Wilson,WR34,5400.0,ARI
+Josh Jacobs,RB31,5394.0,GBP
+Rhamondre Stevenson,RB32,5378.0,NEP
+Josh Downs,WR35,5331.0,KCC
+T.J. Hockenson,TE10,5294.0,MIN
+Travis Etienne,RB33,5249.0,NOS
+Omar Cooper Jr.,WR36,5242.0,NYJ
+Jadarian Price,RB34,5226.0,SEA
+A.J. Brown,WR37,5154.0,NEP
+Stefon Diggs,WR38,5090.0,WAS
+Dalton Kincaid,TE11,5063.0,BUF
+Jaylen Waddle,WR39,5057.0,DEN
+Makai Lemon,WR40,5046.0,PHI
+Travis Kelce,TE12,5026.0,KCC
+Jordan Addison,WR41,5023.0,MIN
+Aaron Jones,RB35,4926.0,MIN
+Minnesota Vikings,DST2,4907.0,MIN
+Matthew Stafford,QB15,4899.0,LAR
+Brenton Strange,TE13,4880.0,JAC
+Germie Bernard,WR42,4866.0,PIT
+RJ Harvey,RB36,4853.0,DEN
+Kenyon Sadiq,TE14,4824.0,NYJ
+Bo Nix,QB16,4823.0,DEN
+DK Metcalf,WR43,4778.0,PIT
+Jaxson Dart,QB17,4774.0,NYG
+Khalil Shakir,WR44,4757.0,BUF
+Kyle Pitts,TE15,4699.0,ATL
+Fernando Mendoza,QB18,4696.0,LVR
+Mike Washington Jr.,RB38,4692.0,LVR
+Emmett Johnson,RB39,4678.0,KCC
+Sam Darnold,QB19,4664.0,SEA
+Jordan Mason,RB40,4662.0,MIN
+Brandon Aubrey,PK1,4649.0,DAL
+Cam Ward,QB20,4634.0,TEN
+David Montgomery,RB41,4632.0,HOU
+Tyler Allgeier,RB42,4617.0,ARI
+Deebo Samuel,WR45,4603.0,SFO
+Xavier Worthy,WR46,4574.0,KCC
+Romeo Doubs,WR47,4547.0,NEP
+Baker Mayfield,QB21,4541.0,TBB
+Marvin Harrison Jr.,WR48,4532.0,HOU
+Jacory Croskey-Merritt,RB43,4520.0,WAS
+Hunter Henry,TE16,4512.0,NEP
+Antonio Williams,WR49,4512.0,WAS
+Alec Pierce,WR50,4500.0,IND
+Los Angeles Rams,DST3,4485.0,LAR
+Adonai Mitchell,WR51,4480.0,NYJ
+TreVeyon Henderson,RB44,4463.0,NEP
+Ja'Kobi Lane,WR52,4443.0,BAL
+Jakobi Meyers,WR53,4436.0,JAC
+Chris Bell,WR54,4417.0,MIA
+Malachi Fields,WR55,4381.0,NYG
+Denver Broncos,DST4,4362.0,DEN
+Brian Robinson,RB45,4340.0,ATL
+Terrance Ferguson,TE17,4334.0,LAR
+Justin Herbert,QB22,4219.0,LAC
+Pat Freiermuth,TE18,4210.0,PIT
+Tank Dell,WR56,4199.0,HOU
+Chris Rodriguez,RB46,4192.0,JAC
+Juwan Johnson,TE19,4191.0,NOS
+Rachaad White,RB47,4177.0,WAS
+Terry McLaurin,WR57,4156.0,WAS
+Dallas Goedert,TE20,4143.0,PHI
+Brian Thomas Jr.,WR58,4114.0,JAC
+Jake Ferguson,TE21,4099.0,DAL
+Keon Coleman,WR59,4098.0,BUF
+Houston Texans,DST5,4078.0,HOU
+Jalen Hurts,QB23,4072.0,PHI
+Kyler Murray,QB24,4056.0,MIN
+Michael Mayer,TE22,4048.0,LVR
+Chigoziem Okonkwo,TE23,4012.0,WAS
+Kenneth Gainwell,RB48,4004.0,TBB
+Michael Penix Jr.,QB25,3995.0,ATL
+Keenan Allen,WR60,3981.0,SFO
+San Francisco 49ers,DST6,3979.0,SFO
+Courtland Sutton,WR61,3947.0,DEN
+J.K. Dobbins,RB49,3932.0,JAC
+Dylan Sampson,RB50,3886.0,CLE
+Jalen McMillan,WR62,3866.0,TBB
+Wan'Dale Robinson,WR63,3813.0,TEN
+Jonathon Brooks,RB51,3796.0,CAR
+Tank Bigsby,RB52,3795.0,PHI
+Jaylin Noel,WR64,3777.0,HOU
+Dalton Schultz,TE24,3768.0,HOU
+Jayden Higgins,WR65,3751.0,HOU
+Kayshon Boutte,WR66,3749.0,HOU
+Michael Pittman,WR67,3738.0,PIT
+Mark Andrews,TE25,3712.0,BAL
+Tyjae Spears,RB53,3700.0,TEN
+Jayden Reed,WR68,3697.0,GBP
+Quentin Johnston,WR69,3652.0,LAC
+Roman Wilson,WR70,3651.0,PIT
+Chris Godwin,WR72,3574.0,TBB
+Rashid Shaheed,WR73,3506.0,SEA
+Rashod Bateman,WR74,3488.0,BAL
+Kansas City Chiefs,DST7,3486.0,KCC
+Pittsburgh Steelers,DST8,3477.0,PIT
+Oronde Gadsden,TE26,3475.0,LAC
+Kaleb Johnson,RB55,3466.0,GBP
+Alvin Kamara,RB56,3462.0,NOS
+Mike Gesicki,TE27,3413.0,CIN
+Tyrone Tracy,RB57,3391.0,NYG
+Ted Hurst,WR75,3390.0,TBB
+Tre Harris,WR76,3369.0,LAC
+Jaylen Wright,RB58,3345.0,MIA
+Zachariah Branch,WR77,3324.0,ATL
+Evan McPherson,PK2,3312.0,CIN
+Elic Ayomanor,WR78,3311.0,TEN
+New England Patriots,DST9,3288.0,NEP
+J.J. McCarthy,QB26,3258.0,NYG
+Mason Taylor,TE28,3230.0,NYJ
+Ricky Pearsall,WR79,3168.0,SFO
+Xavier Hutchinson,WR80,3143.0,HOU
+MarShawn Lloyd,RB59,3141.0,GBP
+David Njoku,TE29,3140.0,LAC
+Cameron Dicker,PK3,3134.0,LAC
+Travis Hunter,WR81,3133.0,JAC
+Cooper Kupp,WR82,3029.0,SEA
+Kendre Miller,RB60,3024.0,DAL
+Cade Otton,TE30,3012.0,TBB
+Trevor Etienne,RB61,3007.0,CAR
+Elijah Sarratt,WR83,3005.0,BAL
+Jerry Jeudy,WR84,2995.0,CLE
+Jauan Jennings,WR85,2962.0,FA
+Troy Franklin,WR86,2951.0,DEN
+Jacksonville Jaguars,DST10,2910.0,JAC
+Eli Stowers,TE31,2898.0,PHI
+Kevin Coleman,WR87,2892.0,MIA
+Aaron Rodgers,QB28,2887.0,FA
+Tez Johnson,WR88,2884.0,TBB
+Sean Tucker,RB62,2871.0,TBB
+Tory Horton,WR89,2869.0,SEA
+Chris Boswell,PK4,2809.0,PIT
+Nicholas Singleton,RB63,2808.0,TEN
+Roschon Johnson,RB64,2806.0,CHI
+Tyler Higbee,TE32,2795.0,LAR
+Elijah Arroyo,TE33,2741.0,SEA
+Jahan Dotson,WR91,2722.0,ATL
+Noah Gray,TE34,2696.0,KCC
+Evan Engram,TE35,2693.0,DEN
+Will Shipley,RB66,2679.0,PHI
+Tyquan Thornton,WR92,2674.0,KCC
+Dawson Knox,TE36,2649.0,BUF
+Christian Kirk,WR93,2642.0,SFO
+Cole Kmet,TE37,2635.0,CHI
+Chicago Bears,DST11,2592.0,CHI
+Isaiah Bond,WR94,2576.0,CLE
+Jalen Royals,WR95,2548.0,KCC
+Daniel Jones,QB29,2518.0,ATL
+Cleveland Browns,DST12,2510.0,CLE
+Ray Davis,RB67,2499.0,BUF
+Marvin Mims,WR96,2487.0,DEN
+Darnell Mooney,WR97,2477.0,NYG
+Darren Waller,TE38,2472.0,CAR
+Ja'Tavion Sanders,TE39,2463.0,CAR
+Buffalo Bills,DST13,2458.0,BUF
+Jalen Tolbert,WR98,2451.0,MIA
+Kaytron Allen,RB68,2436.0,MIA
+Philadelphia Eagles,DST14,2433.0,PHI
+Ty Simpson,QB30,2419.0,LAR
+Seth McGowan,RB69,2413.0,IND
+Baltimore Ravens,DST15,2373.0,BAL
+Max Klare,TE40,2369.0,LAR
+Calvin Ridley,WR99,2366.0,TEN
+Green Bay Packers,DST16,2355.0,GBP
+Shedeur Sanders,QB31,2339.0,CLE
+Joshua Palmer,WR100,2338.0,BUF
+Demond Claiborne,RB70,2303.0,MIN
+Tua Tagovailoa,QB32,2294.0,FA
+Kendrick Bourne,WR101,2226.0,ARI
+Trey Benson,RB71,2215.0,ARI
+Detroit Lions,DST17,2210.0,DET
+Tampa Bay Buccaneers,DST18,2175.0,TBB
+Xavier Legette,WR102,2168.0,CAR
+Luke Musgrave,TE41,2167.0,GBP
+Isiah Pacheco,RB72,2153.0,DET
+Devin Singletary,RB73,2093.0,NYG
+Tutu Atwell,WR103,2082.0,LAR
+Deion Burks,WR104,2073.0,IND
+Jake Elliott,PK5,2059.0,PHI
+Harrison Butker,PK6,2058.0,KCC
+Barion Brown,WR105,2030.0,NOS
+Jordan James,RB74,2003.0,SFO
+Chris Brazzell II,WR106,1998.0,CAR
+Skyler Bell,WR107,1962.0,BUF
+Jonnu Smith,TE42,1956.0,GBP
+Noah Fant,TE43,1908.0,NOS
+Dameon Pierce,RB75,1855.0,CHI
+Elijah Moore,WR108,1830.0,PHI
+James Conner,RB76,1813.0,ARI
+CJ Daniels,WR109,1775.0,LAR
+Jerome Ford,RB78,1751.0,ARI
+Tyler Bass,PK7,1750.0,BUF
+Devin Neal,RB79,1742.0,WAS
+New York Giants,DST19,1723.0,NYG
+Brandon Aiyuk,WR110,1718.0,WAS
+Calvin Austin III,WR111,1713.0,NYG
+John Metchie,WR112,1663.0,CAR
+Tyreek Hill,WR113,1650.0,FA
+Jack Endries,TE44,1633.0,CIN
+Cedric Tillman,WR114,1595.0,NOS
+Luke McCaffrey,WR115,1560.0,WAS
+Spencer Rattler,QB33,1552.0,NOS
+Anthony Richardson,QB34,1549.0,IND
+Justin Fields,QB35,1546.0,KCC
+Dyami Brown,WR119,1546.0,WAS
+Najee Harris,RB83,1539.0,FA
+Jalen Milroe,QB36,1528.0,SEA
+Darius Slayton,WR122,1520.0,FA
+Michael Trigg,TE46,1519.0,DAL
+Garrett Nussmeier,QB38,1506.0,KCC
+Josh Reynolds,WR123,1500.0,NYJ
+Jermaine Burton,WR124,1495.0,FA
+Curtis Samuel,WR126,1475.0,FA
+Marquise Brown,WR127,1462.0,FA
+Nick Chubb,RB86,1423.0,FA
+Jason Myers,PK9,1421.0,SEA
+DeAndre Hopkins,WR129,1411.0,FA
+Zach Ertz,TE47,1407.0,PHI
+Tyler Lockett,WR130,1399.0,FA
+Kareem Hunt,RB87,1398.0,FA
+Xavier Restrepo,WR131,1383.0,TEN
+Jake Moody,PK10,1381.0,ATL
+Miles Sanders,RB88,1369.0,FA
+Los Angeles Chargers,DST20,1368.0,LAC
+Joe Mixon,RB89,1356.0,SEA
+Adam Thielen,WR133,1317.0,FA
+Indianapolis Colts,DST21,1286.0,IND
+Brandin Cooks,WR136,1250.0,SFO
+Austin Ekeler,RB92,1245.0,WAS
+Zay Jones,WR138,1222.0,ARI
+Carson Wentz,QB41,1192.0,MIN
+Dillon Gabriel,QB42,1183.0,CLE
+Jake Bates,PK12,1179.0,DET
+Elijah Mitchell,RB97,1163.0,PHI
+Matt Gay,PK13,1152.0,LVR
+Russell Wilson,QB48,1144.0,FA
+Will Howard,QB49,1141.0,PIT
+Jason Sanders,PK14,1126.0,NYJ
+Damien Martinez,RB114,1124.0,FA
+Taysom Hill,TE58,1103.0,FA
+Daniel Carlson,PK15,1100.0,MIA
+Brandon McManus,PK16,1099.0,LAR
+Kirk Cousins,QB58,1087.0,MIN
+Ty Chandler,RB134,1065.0,NOS
+Tyler Shough,QB61,1045.0,NOS
+Wil Lutz,PK19,1037.0,DEN
+Jameis Winston,QB62,1010.0,NYG
+Joey Slye,PK20,993.0,TEN
+Ka'imi Fairbairn,PK21,965.0,HOU
+Raheem Mostert,RB155,949.0,FA
+New York Jets,DST22,929.0,NYJ
+Washington Commanders,DST23,886.0,WAS
+Cincinnati Bengals,DST24,874.0,CIN
+Cairo Santos,PK23,805.0,CHI
+Tyler Loop,PK24,794.0,BAL
+Chase McLaughlin,PK27,759.0,TBB
+Will Reichard,PK28,756.0,MIN
+Cam Little,PK29,726.0,JAC
+Justin Tucker,PK30,725.0,KCC
+Arizona Cardinals,DST25,647.0,ARI
+Carolina Panthers,DST26,623.0,CAR
+Spencer Shrader,PK34,609.0,IND
+Atlanta Falcons,DST27,473.0,ATL
+Harrison Mevis,PK40,416.0,BAL
+Chad Ryland,PK41,414.0,ARI
+Las Vegas Raiders,DST28,392.0,LVR
+Joshua Karty,PK46,343.0,LAR
+Riley Patterson,PK48,280.0,BAL
+New Orleans Saints,DST29,247.0,NOS
+Andres Borregales,PK59,177.0,NEP
+Dallas Cowboys,DST30,146.0,DAL
+Blake Grupe,PK63,145.0,LAR
+Dominic Zvada,PK64,145.0,NYG
+Ryan Fitzgerald,PK65,135.0,CAR
+Kansei Matsuzawa,PK71,108.0,LVR
+Eddy Pineiro,PK74,98.0,SFO
+Tennessee Titans,DST31,90.0,TEN
+Matthew Wright,PK75,89.0,TEN
+Andre Szmyt,PK79,78.0,CLE
+Tanner Brown,PK81,64.0,NOS
+Drew Stevens,PK93,30.0,WAS
+Charlie Smyth,PK97,19.0,NOS
+Miami Dolphins,DST32,0.0,MIA
+Lenny Krieg,PK110,0.0,GBP
+Maddux Trujillo,PK112,0.0,BUF
+Trey Smack,PK113,0.0,GBP
+2027 Early 1st,PICK,5494.0,FA
+2028 Early 1st,PICK,4779.0,FA
+2027 Mid 1st,PICK,4716.0,FA
+2029 Early 1st,PICK,4390.0,FA
+2028 Mid 1st,PICK,4335.0,FA
+2027 Late 1st,PICK,4335.0,FA
+2028 Late 1st,PICK,4093.0,FA
+2029 Mid 1st,PICK,4027.0,FA
+Caleb Douglas,WR34,3722.0,MIA
+2029 Late 1st,PICK,3686.0,FA
+2027 Early 2nd,PICK,3667.0,FA
+Pat Bryant,WR37,3490.0,DEN
+2027 Mid 2nd,PICK,3381.0,FA
+De'Zhaun Stribling,WR40,3309.0,SFO
+2028 Early 2nd,PICK,3290.0,FA
+Kaelon Black,RB36,3240.0,SFO
+2027 Late 2nd,PICK,3148.0,FA
+2028 Mid 2nd,PICK,3123.0,FA
+Eli Raridon,TE12,3110.0,NEP
+2029 Early 2nd,PICK,3103.0,FA
+2028 Late 2nd,PICK,2925.0,FA
+2029 Mid 2nd,PICK,2878.0,FA
+Tre Tucker,WR56,2789.0,LVR
+Woody Marks,RB46,2780.0,HOU
+2029 Late 2nd,PICK,2744.0,FA
+Harrison Wallace,WR59,2715.0,ARI
+Malik Washington,WR61,2706.0,MIA
+AJ Barner,TE19,2650.0,SEA
+2027 Early 3rd,PICK,2642.0,FA
+Cyrus Allen,WR75,2556.0,KCC
+Josh Cameron,WR77,2537.0,JAC
+2027 Mid 3rd,PICK,2528.0,FA
+Rico Dowdle,RB48,2526.0,PIT
+Isaac TeSlaa,WR78,2511.0,DET
+Ryan Flournoy,WR79,2486.0,DAL
+Jack Bech,WR81,2453.0,LVR
+Chimere Dike,WR82,2442.0,TEN
+2028 Early 3rd,PICK,2432.0,FA
+Demario Douglas,WR85,2417.0,NEP
+Konata Mumpfield,WR86,2411.0,LAR
+2027 Late 3rd,PICK,2363.0,FA
+Malik Willis,QB28,2353.0,MIA
+Dontayvion Wicks,WR88,2324.0,PHI
+2028 Mid 3rd,PICK,2295.0,FA
+Gunnar Helm,TE26,2280.0,TEN
+Keaton Mitchell,RB57,2255.0,LAC
+Devaughn Vele,WR90,2246.0,NOS
+Zavion Thomas,WR91,2185.0,CHI
+Darnell Washington,TE30,2168.0,PIT
+2029 Early 3rd,PICK,2150.0,FA
+Joe Milton,QB31,2148.0,PHI
+2028 Late 3rd,PICK,2142.0,FA
+Justice Hill,RB59,2135.0,BAL
+2029 Mid 3rd,PICK,2067.0,FA
+Kyle Williams,WR96,2064.0,NEP
+Audric Estime,RB60,2059.0,NOS
+Carson Beck,QB33,2052.0,ARI
+Savion Williams,WR101,1994.0,GBP
+Emanuel Wilson,RB62,1986.0,SEA
+Treylon Burks,WR103,1974.0,WAS
+Jaylin Lane,WR104,1974.0,WAS
+Kimani Vidal,RB64,1966.0,LAC
+Jordan Watkins,WR107,1922.0,SFO
+2029 Late 3rd,PICK,1899.0,FA
+Darius Cooper,WR108,1897.0,PHI
+Sione Vaki,RB67,1870.0,DET
+2027 Early 4th,PICK,1846.0,FA
+Raheim Sanders,RB68,1836.0,CLE
+Corey Kiner,RB71,1823.0,NEP
+Colby Parkinson,TE36,1822.0,LAR
+2027 Mid 4th,PICK,1812.0,FA
+Adam Randall,RB72,1811.0,BAL
+Tommy Tremble,TE37,1801.0,CAR
+Greg Dulcich,TE38,1800.0,MIA
+Samaje Perine,RB74,1785.0,CIN
+Oscar Delp,TE39,1778.0,NOS
+Efton Chism,WR113,1760.0,NEP
+Jalon Daniels,QB35,1758.0,TBB
+Myles Price,WR114,1752.0,MIN
+Bryce Lance,WR116,1737.0,NOS
+2028 Early 4th,PICK,1728.0,FA
+Reggie Virgil,WR117,1719.0,ARI
+Dohnte Meyers,WR120,1693.0,CIN
+Jacoby Brissett,QB36,1672.0,BAL
+2027 Late 4th,PICK,1666.0,FA
+Bam Knight,RB79,1633.0,ARI
+DJ Giddens,RB80,1630.0,IND
+Isaiah Davis,RB81,1620.0,NYJ
+2028 Mid 4th,PICK,1601.0,FA
+Ben Sinnott,TE43,1594.0,WAS
+Jalen Nailor,WR123,1582.0,LVR
+Mac Jones,QB37,1575.0,SFO
+Sam Roush,TE44,1573.0,CHI
+LeQuint Allen,RB84,1572.0,JAC
+2029 Early 4th,PICK,1519.0,FA
+Tai Felton,WR124,1502.0,MIN
+Geno Smith,QB39,1496.0,NYJ
+2029 Mid 4th,PICK,1466.0,FA
+Matthew Hibner,TE47,1458.0,BAL
+Andrei Iosivas,WR125,1453.0,CIN
+2028 Late 4th,PICK,1450.0,FA
+Isaiah Williams,WR128,1433.0,NYJ
+Dont'e Thornton,WR129,1426.0,LVR
+Nate Boerkircher,TE48,1424.0,JAC
+Theo Johnson,TE50,1411.0,NYG
+Devontez Walker,WR131,1394.0,BAL
+Kalif Raymond,WR132,1390.0,CHI
+Mack Hollins,WR133,1380.0,NEP
+Ty Johnson,RB89,1380.0,BUF
+Brenen Thompson,WR139,1314.0,LAC
+Cade Klubnik,QB40,1301.0,NYJ
+Malik Benson,WR141,1292.0,LVR
+Jake Tonges,TE54,1287.0,SFO
+Tyler Goodson,RB91,1284.0,DAL
+Colbie Young,WR142,1270.0,CIN
+Eli Heidenreich,RB92,1270.0,PIT
+Tahj Brooks,RB94,1264.0,CIN
+George Holani,RB93,1264.0,SEA
+Jordan Whittington,WR143,1263.0,LAR
+Chris Brooks,RB95,1257.0,GBP
+Brashard Smith,RB96,1255.0,KCC
+2029 Late 4th,PICK,1249.0,FA
+Josh Cuevas,TE55,1243.0,BAL
+Marlin Klein,TE56,1234.0,HOU
+Mitchell Evans,TE58,1229.0,CAR
+Max Hurleman,WR146,1228.0,PIT
+KeAndre Lambert-Smith,WR148,1206.0,LAC
+Jacob Cowing,WR149,1194.0,SFO
+Justin Joly,TE59,1190.0,MIA
+Deshaun Watson,QB41,1188.0,CLE
+Jaydon Blue,RB97,1183.0,PHI
+Charlie Kolar,TE60,1181.0,LAC
+Jahdae Walker,WR150,1164.0,CHI
+Elijah Higgins,TE62,1158.0,ARI
+Davis Allen,TE63,1157.0,LAR
+Jaleel McLaughlin,RB98,1157.0,LAC
+Brevyn Spann-Ford,TE65,1150.0,DAL
+Malachi Corley,WR151,1150.0,CLE
+Drew Lock,QB43,1149.0,SEA
+Erick All,TE66,1141.0,CIN
+Kameron Johnson,WR155,1112.0,TBB
+Jarquez Hunter,RB100,1078.0,NOS
+Skyy Moore,WR158,1062.0,GBP
+Malik Davis,RB101,1062.0,DAL
+Emari Demercado,RB102,1055.0,HOU
+Rasheen Ali,RB103,1050.0,BAL
+Will Kacmarek,TE67,1035.0,MIA
+Cade Stover,TE68,1025.0,HOU
+Jalin Hyatt,WR159,1025.0,NYG
+Kedon Slovis,QB48,1013.0,ARI
+KaVontae Turpin,WR160,1003.0,DAL
+Trey Palmer,WR162,994.0,NOS
+Jimmy Horn,WR163,993.0,CLE
+Demarcus Robinson,WR164,986.0,SFO
+J'Mari Taylor,RB104,976.0,JAC
+Tyson Bagent,QB50,972.0,CHI
+Quinn Ewers,QB51,970.0,JAC
+Isaac Guerendo,RB106,958.0,SFO
+Olamide Zaccheaus,WR165,950.0,ATL
+Daniel Bellinger,TE69,936.0,TEN
+Tyler Badie,RB107,918.0,DEN
+Jonathan Mingo,WR166,883.0,DAL
+Tanner Koziol,TE70,860.0,JAC
+Marcus Mariota,QB54,858.0,WAS
+Bo Melton,WR168,848.0,GBP
+Greg Dortch,WR169,816.0,BUF
+Israel Abanikanda,RB109,810.0,DAL
+Javon Baker,WR171,801.0,SFO
+David Bell,WR170,801.0,CLE
+Dylan Laube,RB110,799.0,LVR
+Jam Miller,RB111,794.0,ATL
+Riley Leonard,QB55,790.0,IND
+Luke Schoonmaker,TE71,790.0,DAL
+Khalil Herbert,RB112,786.0,ATL
+Xavier Gipson,WR172,784.0,NYG
+CJ Donaldson,RB113,770.0,NOS
+Tanner McKee,QB56,762.0,PHI
+Josh Williams,RB114,750.0,TBB
+Jacob Saylors,RB115,747.0,DET
+Tyler Huntley,QB57,702.0,BAL
+Kalel Mullings,RB117,694.0,TEN
+Cody White,WR175,685.0,MIN
+Kyle McCord,QB58,630.0,MIA
+Brevin Jordan,TE73,618.0,HOU
+Frank Gore Jr.,RB118,617.0,BUF
+Kendall Milton,RB119,586.0,CIN
+Brock Wright,TE75,584.0,DET
+Michael Carter,RB121,582.0,TEN
+Foster Moreau,TE76,562.0,HOU
+Phil Mafah,RB122,556.0,NYG
+Gabriel Davis,WR176,550.0,BUF
+Mason Rudolph,QB60,529.0,PIT
+Jawhar Jordan,RB123,527.0,HOU
+Arian Smith,WR178,518.0,NYJ
+Ashton Dulin,WR180,486.0,IND
+Tyler Johnson,WR181,482.0,NYJ
+Tyrell Shavers,WR182,464.0,BUF
+Nick Westbrook-Ikhine,WR183,462.0,IND
+Jared Wiley,TE77,454.0,KCC
+Tylan Wallace,WR185,452.0,CLE
+Adam Trautman,TE78,444.0,DEN
+Bub Means,WR188,440.0,ARI
+Aidan O'Connell,QB61,438.0,LVR
+Devin Duvernay,WR189,436.0,BAL
+Luke Altmyer,QB64,427.0,DET
+Will Levis,QB63,427.0,NYJ
+Trey Lance,QB65,426.0,LAC
+Kenny Pickett,QB66,426.0,CAR
+Jake Browning,QB67,426.0,LAC
+Sam Howell,QB69,425.0,DAL
+AJ Dillon,RB137,424.0,PHI
+Derius Davis,WR208,421.0,LAC
+Isaiah Hodgins,WR211,418.0,PIT
+Gardner Minshew,QB70,404.0,ARI
+Tommy DeVito,QB78,334.0,NEP
+Drew Allar,QB80,314.0,PIT
+Jack Strand,QB81,310.0,ATL
+Davis Mills,QB84,246.0,HOU
+Stetson Bennett,QB86,230.0,LAR
+Tyrod Taylor,QB87,225.0,GBP
+Taylen Green,QB99,207.0,CLE
+Cole Payton,QB105,171.0,PHI
